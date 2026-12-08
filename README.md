@@ -6,6 +6,14 @@
 [![Patreon](https://img.shields.io/badge/Patreon-support-f96854?logo=patreon)](https://patreon.com/iamteedoh)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/iamteedoh)
 
+> [!IMPORTANT]
+> **Contribution & Maintenance Policy:** This project is solo-maintained on a best-effort basis.
+> - **Bug fixes only:** Pull requests are only accepted for bugs that have a **confirmed** GitHub Issue first.
+> - **Feature requests:** Share ideas in [GitHub Discussions (Ideas)](https://github.com/iamteedoh/resolveRepackage/discussions/categories/ideas) — unsolicited feature PRs will be closed without review.
+> - **Want custom features?** Forking under the GPLv3 license is welcomed and encouraged (forks are self-supported).
+>
+> Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening an issue or pull request.
+
 ## Table of Contents
 - [Overview](#overview)
 - [Key Features](#key-features)
@@ -244,14 +252,12 @@ A `.deb` cannot hold a payload above roughly 9 GB, and Resolve is larger than th
 Run with the `--clean-cache` flag or manually delete the cache directory (`/var/cache/resolve-repackage` as root, `$HOME/.cache/resolve-repackage` otherwise).
 
 ## Contributing
-1. Fork the repo and create a feature branch.
-2. Make your changes.
-3. Run the script end-to-end to ensure the workflow still succeeds.
-4. Submit a pull request describing your updates.
-
-Bug reports and enhancement ideas are welcome via GitHub issues. See
-[CONTRIBUTING.md](CONTRIBUTING.md) for the validation suite (ShellCheck,
-`bash -n`, gitleaks) and the full pull request process.
+This project is solo-maintained on a best-effort basis. Bug-fix pull requests
+are accepted only after a bug report has been confirmed by the maintainer;
+feature ideas belong in
+[GitHub Discussions (Ideas)](https://github.com/iamteedoh/resolveRepackage/discussions/categories/ideas).
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the validation suite (ShellCheck,
+`bash -n`, gitleaks) and the full contribution policy.
 
 ## Security
 Please report vulnerabilities privately through GitHub's
