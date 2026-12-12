@@ -1,5 +1,5 @@
 #!/bin/bash
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: AGPL-3.0-or-later
 
 # ==============================================================================
 # DaVinci Resolve .run to .deb Repackager
@@ -12,7 +12,7 @@
 #
 # Author: Tito Valentín
 # Version: 0.4.0 # x-release-please-version
-# License: GNU General Public License v3.0 (see LICENSE)
+# License: GNU Affero General Public License v3.0 (see LICENSE)
 # ==============================================================================
 
 set -euo pipefail
